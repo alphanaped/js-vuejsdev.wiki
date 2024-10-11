@@ -9,3 +9,4 @@ Welcome to the js-vuejsdev wiki!
 * https://www.youtube.com/watch?v=RmKuPLVGU7M
 * https://www.youtube.com/watch?v=-Xe8z6i_hSA
 * https://www.youtube.com/watch?v=I_xLMmNeLDY&pp=ygUSdnVlIGpzIGZ1bGwgY291cnNl
+* https://www.youtube.com/watch?v=h8vuuwY68x0&pp=ygUSdnVlIGpzIGZ1bGwgY291cnNl
